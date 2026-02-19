@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">มินิฝึกคิดเลข</string>
+    <string name="check">ตรวจคำตอบ</string>
+    <string name="reset">รีเซ็ต</string>
+    <string name="exit">ออก</string>
+    <string name="hint_answer">กรอกคำตอบ</string>
+    <string name="correct">ถูกต้อง!</string>
+    <string name="wrong">ผิด!</string>
+    <string name="score_format">คะแนน: %1$d | สูงสุด: %2$d</string>
+    <string name="back">กลับ</string>
+
+</resources>

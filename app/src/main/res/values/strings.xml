@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Mini Math Trainer</string>
+    <string name="check">Check</string>
+    <string name="reset">Reset</string>
+    <string name="exit">Exit</string>
+    <string name="hint_answer">Enter Answer</string>
+    <string name="correct">Correct!</string>
+    <string name="wrong">Wrong!</string>
+    <string name="back">Back</string>
+    <string name="score_format">Score: %1$d | High Score: %2$d</string>
+</resources>
+
